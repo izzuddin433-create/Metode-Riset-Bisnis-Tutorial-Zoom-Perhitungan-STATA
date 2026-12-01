@@ -1,0 +1,6 @@
+{
+  "name": "Panduan Ekonometrika & Stata: Regresi Data Keuangan",
+  "description": "Ringkasan eksekutif, materi belajar terstruktur, simulator uji diagnostik, dan kumpulan screenshot perhitungan Stata dari rekaman workshop regresi data panel, GMM, 2SLS, dan Refinitiv Eikon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

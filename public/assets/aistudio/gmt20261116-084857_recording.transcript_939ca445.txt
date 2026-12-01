@@ -1,0 +1,907 @@
+Bimo S: Data keberlakuan.
+
+Bimo S: Jadi saya memakai Beef dua Device dulu Bentar.
+
+Bimo S: Nah, saya pakai.
+
+Bimo S: Sudah kelihatannya. Oke.
+
+Bimo S: Nah, saya pakai data. Teman teman yang ini. Saya nggak tau berapa saya pakai aja.
+
+Bimo S: Nah, teman teman, bisa buka statanya?
+
+Bimo S: Sebenarnya, dalam Mazdar tuh.
+
+Bimo S: Satu aja lah.
+
+Bimo S: Nama saya Bimo Setiawan saya. Satunya di Uns tahun. Sembilan belas, dua ribu, sembilan belas, dua ribu, tiga tahun, dua ribu, dua puluh empat S. Dua di Ugm. Nah, langsung nanti. Bisa cari profile saya. Di Google. Scholar juga ada.
+
+Bimo S: Nah, teman teman, ada dua pilihan sih. Sebenarnya, Dalam data, kalian bisa membuat variabel itu lewat Xl. Itu yang biasanya banyak digunakan orang orang maupun dari buffel gitu.
+
+Bimo S: Jadi, ini salah satu Data yang bisa mau saya pakai
+
+Bimo S: dari daerah keuangan Bank konvensional tahun dua ribu, dua puluh lima.
+
+Bimo S: Pertama dari Tonton Istaka ini, misalkan ini
+
+Bimo S: Tas Tata. Berapa versinya? Bisa kalian buka terus? Lan bisa lampir ke kliknya ke buffel?
+
+Bimo S: Nah, semua nanti. Dari perusahaan ini yang akan menjalankan Prosedurnya
+
+Bimo S: melakukan cording. Nah, ini di atas. Ada
+
+Bimo S: Clear. Itu untuk untuk detail detail biasa. Untuk awal untuk melampirkan operasi sebelumnya, itu sudah dikirimkan terlebih dahulu. Lalu ada posisi data kalian. Itu ada di sebelah mana?
+
+Bimo S: Kalau dipunyai, tak tak posisikan di C di C di user lalu di download.
+
+Bimo S: Lalu untuk melakukan impor itu, ada impor.
+
+Bimo S: Lalu jenis file nya. Itu Excel. Nama file nya. Dan ini adalah keterangannya saran dari sini.
+
+Bimo S: Sekitaran dari sini. Klik exclit.
+
+Bimo S: Nah, setelah klik lain, bisa cek teman datanya dari sini di data editor. Nah, ini bisa dicek.
+
+Bimo S: Ini kan? Kelihatan data mentahnya seperti ini.
+
+Bimo S: Network. Kenapa ada merah merah? Itu artinya tetap belum bisa membaca. Ada
+
+Bimo S: apa istilahnya? Glitch lah, kan? Pakai Deal nya bisa baca angka? Nah, kalau ada cara mengatasinya mengatasinya. Ada dengan cara melakukan endor
+
+Bimo S: Ini Udah ada beberapa. Aku incode ini beberapa
+
+Bimo S: Misalkan bank. Lima puluh empat, jadi bank It dan sebagainya sampai ke bawah. Ini nastar di input semua.
+
+Bimo S: Ada yang salah jaminan ini, Oke, Yang
+
+Bimo S: Mbak.
+
+Bimo S: Dia kan kuat sebelah kanan.
+
+Bimo S: Nah, harusnya seperti ini. Tapi bentar tadi yang
+
+Bimo S: data year nya belum keluar. Ya,
+
+Bimo S: anggun, ada klitch Data ini perlu dicek. Ini
+
+Bimo S: soalnya yang koin desain yang kita langsung juga bisa.
+
+Bimo S: Totalyability juga Bisa
+
+Bimo S: belum bisa, ya? Masih bisa,
+
+Bimo S: Mbak Teusa Bisa minta tolong cekkan data ini, Mbak.
+
+Bimo S: Aku kirim Mbak.
+
+Bimo S: Jadi ini kan yang nyur Ini ada Klik sih. Ada yang isinya itu
+
+Bimo S: aku Nggak tahu, ini perlu di.
+
+Bimo S: Jadi yang ini nggak bisa di incode sih.
+
+Bimo S: Mesin apa?
+
+Bimo S: Nah, setelah di impor kanannya, kayaknya nggak perlu diimport, Nggak bisa, Kak. Biar dari sini kan? Dia nggak merah.
+
+Bimo S: Misalkan kita mau melihat atau membangun variabel Ruang Ada, tapi ini buat contoh aja.
+
+Bimo S: Nah, Retana. Penasehkan Net Income After Tax dibagi dengan total aset.
+
+Bimo S: Maka di sini aku ada.
+
+Bimo S: Sudah ada perable? Apa namanya Bentar?
+
+Bimo S: Nah, ini Net untuk Marketplace dibagi kota lasek untuk membangun.
+
+Bimo S: Dan sekarang.
+
+Bimo S: Nah, bungsor ini apa? Untuk mengatasi
+
+Bimo S: Extreme Value? Jadi, Extreme Value itu apa Misalkan Begini, Saya memiliki sepuluh mahasiswa.
+
+Bimo S: Delapan mahasiswa itu, kan? Nilainya antara tujuh sama delapan. Tapi ada dua mahasiswa. Satu mahasiswa itu nilanya sepuluh dan Satunya tuh lima. Nah, dua, ini kan Nilai ekstrem, ya? Di mana nilai ekstrim itu? Keduanya, Itu akan mempengaruhi rerata
+
+Bimo S: variabel nantinya, jadi itu perlu Kita keluarkan dari
+
+Bimo S: distribusi atau dianggap distribusi. Tidak normal, kan? Data itu ada data. Ada dua, Ya, atau memang data data parametrik dan Data non parametrik. Nah,
+
+Bimo S: di keuangan di keuangan Non ke pelabuhan. Datanya, kan Pasti parametr
+
+Bimo S: atau harus memenuhi distribusi yang normal gitu. Nah, jika Ada distribusi non normal. Itu harus dikeluarkan agar tidak mempengaruhi hasilnya nanti.
+
+Bimo S: Nah, ini setelah ini. Setelah dapat nilainya, sudah kita cek,
+
+Bimo S: cuma udah, ada. Jadi kita ganti aja
+
+Bimo S: kalau asetnya
+
+Bimo S: asep Ay
+
+Bimo S: Nah. Ini, variabel ruanya ini. Kan distribusinya
+
+Bimo S: reservasinya. Sebanyak dua ratus tiga puluh dua di Sembilan puluh sembilan persen. Itu. Ada nilai sekitar
+
+Bimo S: dua puluh tiga, sembilan. Ya, mengingat di sini.
+
+Bimo S: Next aja.
+
+Bimo S: Ini bahan karya apel, lalu dan melakukan teknisi sederhana.
+
+Bimo S: Dessert dessert nya dengan dua hal.
+
+Bimo S: Individualnya bank dan jamnya Itu Nanti ada dessert, kan?
+
+Bimo S: Sinyal, misalkan saya mau sih.
+
+Bimo S: Wah, Terus
+
+Bimo S: Bisa Mbak. Nah, bentuknya gini. Ini. Nanti dia pakai Ols. Kalau pengin pakai F dia cukup di koma F
+
+Bimo S: ataupun Rw. Tiga koma, Enam, tapi sebelum sebenarnya. Kalau sebelum melakukan pengujian, itu ada namanya Spa Park
+
+Bimo S: Sama Houseman untuk model, Tapi kita plastik di mana Ini efek Dulu
+
+Bimo S: sudah.
+
+Bimo S: Nah, terlihat itu cuma. Ini namanya regresif, bukan? Multi corregation. Karena cuma X nya cuma satu, Nanti kita coba lagi multi corregion Ini yang sederhana yang
+
+Bimo S: Singlear Creation. Di mana From? Performance Itu
+
+Bimo S: tidak memiliki pengaruh yang signifikan terhadap
+
+Bimo S: kredit macet atau Npl gitu di sini,
+
+Bimo S: Nah, koefisiennya itu sebesar negatif Lima, tapi dengan nilai P itu
+
+Bimo S: nol Koma lima, dan T. Itu negatif. Nol Koma enam, tujuh, Nah,
+
+Bimo S: X Key. Itu dikatakan signifikan ketika itu yang pertama itu atau signifikan di sebuah persen, Itu harus nilainya di angka satu koma
+
+Bimo S: enam, sembilan, begitu Atau di nilai P Itu nol koma satu. Itu minimumnya. Yang kedua akan signifikan di tingkat lima persen. Ketika nilai P, itu satu koma, Sembilan, dua ataupun nilai P Itu nol Koma nol lima.
+
+Bimo S: Nah, yang ketiga, kan? Signifikan di bintang Sat bintang tiga atau satu persen itu Ketika nilai T nya itu
+
+Bimo S: dua koma. Lima, empat. Kalau nggak salah kalau bevel nya itu nol. Koma, nol, nol, satu.
+
+Bimo S: Koma nol, satu gitu.
+
+Bimo S: Nah, terus ini Kan Single Regulation. Lalu berikutnya kita coba multi legration. Kita tambah X nya Tadi X nya cuma satu
+
+Bimo S: simpel kalau Mau lihat multi correction? Misalkan kita cari extend apa? Ya,
+
+Bimo S: selain yang saya sudah gunakan misalkan
+
+Bimo S: Thomses itu, kan Dari Lock D A dengan Dokter Asep yang Korea terapi S. Lima klik T A.
+
+Bimo S: Misalkan nih
+
+Bimo S: total aset gitu.
+
+Bimo S: Lalu ini tes kalau nggak perlu, nggak perlu melakukan
+
+Bimo S: Lock itu kan sebenarnya cuma menyederakan akan melakukan.
+
+Bimo S: Baik, terus kita cek.
+
+Bimo S: Baik, Brazil minimal log pa nya,
+
+Bimo S: dan kita ambil di seni. Rock Nah, ini baru multiplek page nya sekarang, Mbak.
+
+Bimo S: Aduh, hasilnya masih sama nggak signifikan
+
+Bimo S: di mana baik front Performance atau From Perfortability yang dukur. Dari Roa, itu enggak mempengaruhi Npl secara signifikan. Begitu pula dengan Lock. Dl.
+
+Bimo S: Juga sama,
+
+Bimo S: entah kenapa, entah datanya atau mungkin datanya memang sedikit, ya, Jadi kalau data memang observasi yang ideal itu minimal lima ratus. Jangan dua ratus beda. Kalau data primer buat yang perlakuan itu dua Ratus tiga ratus Sudah Oke,
+
+Bimo S: tapi model sebenarnya memang Ini sangat menentukan, sih. Nah, kita coba pakai model lain. Misalkan kami pakai model Re
+
+Bimo S: takut di sini. Ganti. Asetnya sendiri
+
+Bimo S: apakah. Snack itu hasilnya beda terlihat?
+
+Bimo S: Yang terutama yang from Size Itu berpengaruh positif meskipun. Hanya sepuluh persen seperti Aku bilang, satu koma. Tujuh, enam, kan?
+
+Bimo S: Satu koma, tujuh, dua, Sori, satu, koma, tujuh, dua, satu, koma, sembilan, enam. Nah, itu koma Tujuh, Dua, minimal, dan nol koma satu. Kalau sepuluh persen, jadi dia itu signifikan di sepuluh persen. Artinya bahwa semakin besar
+
+Bimo S: bank justru akan meningkatkan Npl karena positif itu. Atau mereka mengambil resiko lebih banyak gitu. Turistiknya lebih besar. Gitu
+
+Bimo S: atau risiko Kreditnya Lebih banyak gitu.
+
+Bimo S: Gitu sih.
+
+Bimo S: Nah, kita terus bahas. Kita muncul sejenak
+
+Bimo S: sebelum menentukan F atau R. Uji. Apa sih harus dilakukan?
+
+Bimo S: Nah, keselapan uji Ini siap. Bu
+
+Bimo S: Share. Screen Data lainnya
+
+Bimo S: benar nggak.
+
+Bimo S: Pulsa screen, draft. Artikelku yang lain.
+
+Bimo S: Jadi idealnya sebelum melakukan sebelum kita ngerun F atau Re tadi ataupun Ols, Itu ada namanya
+
+Bimo S: ujian statistic sama House.
+
+Bimo S: Secara teori, bukan satu konseptual. Dulu
+
+Bimo S: hipotesis pertama, yaitu ketika
+
+Bimo S: itu dosis pertama ketika Lm itu atau Tidak ada variansi antara individual satu dan lainnya.
+
+Bimo S: Yang mana artinya
+
+Bimo S: regresif dengan Walls secukup gitu nggak perlu pakai Ra. Jadi kalau Lm itu menentukan apakah Wells atau Ra Kalau Fd gitu. Nah, pertama Lm dulu Apakah Fre atau R E Kalau di kasusku ini, di mana itu Hasil cheese buat dan nilai P itu, kan signifikan. Artinya itu nul hanulnya itu ditolak,
+
+Bimo S: yang berarti mengindikasikan bahwa adanya variansi antara individual satu dengan individu yang lain,
+
+Bimo S: atau tetap bisa mendefinisikan bahwa modal Wells itu kurang tepat atau kurang akurat digunakan jadi memerlukan modal re gitu.
+
+Bimo S: Nah, berikutnya. House Men Tes House. Men. Tes itu menentukan untuk apakah
+
+Bimo S: model itu Fe atau re gitu. Nah, F atau Ra ditentukan dengan hanulnya Itu Atau handul hipotesisnya. Itu mengindikasikan bahwa asumsinya koefisien antara F dan Re. Itu tidak sistematis. Itu berbeda, yang berarti Ra sebenarnya sudah cukup Ataupun tidak perlu menaksifkan sampai re gitu.
+
+Bimo S: Nah, di kasusku, ini ternyata halu diterima gitu. Di mana uji menggunakan Ra? Itu Sudah cukup gitu, Jadi nggak usah melakukan fa gitu. Nah, terus coba kita praktekkan di stata. Pengungsian kedua ini
+
+Bimo S: di sini
+
+Bimo S: kemarin besar
+
+Bimo S: di sini
+
+Bimo S: semua
+
+Bimo S: vaksinasi sebentar.
+
+Bimo S: Nah, ini hasilnya signifikan seperti di kasusku.
+
+Bimo S: Jibarnya itu seratus delapan. Lalu Bevil nya nol. Koma nol. Nol. Artinya sangat signifikan. Ya, yang Berarti handel itu ditolak. Atau ada variansi antara
+
+Bimo S: form satu dan lainnya mengindikasikan bahwa Walless itu tidak cukup ataupun perlu dilakukan pengungsian Ri,
+
+Bimo S: makanya Tadi kan? Kalau kita usahakan uji kurang tepat di sini gitu. Nah, berikutnya adalah pengujian hosement
+
+Bimo S: yang ketiganya. Ini store sama store.
+
+Bimo S: Nah, ini Kasusnya sama. Di mana hal hal diterima, kan? Nilai P, kan? Diatas Nol. Koma Nol lima atau artinya tidak signifikan, yang berarti Fa dan Ri itu tidak sistematis berbeda.
+
+Bimo S: Makanya kan Ra lebih tepat. Dan hasilnya juga kan Rea lebih signifikan. Every nggak signifikan yang tadi itu sih, Kemudian sebelum melakukan
+
+Bimo S: estimasi agresi berganda tadi. Jadi ada namanya Statistic sama ujiannya.
+
+Bimo S: Lalu kalau kita mau lihat distribusi datanya, kita bisa terus, bisa, Mbak. Ya,
+
+Bimo S: Observasinya D. Dua ratus tiga puluh dua Nilai maksimalnya.
+
+Bimo S: Wah, S. Delapan puluh tiga. Ini banyak banget.
+
+Bimo S: Nggak normal Sih. Ini Ml Kan maksimal kalau bank yang empat sampai lima persen. Jadi harus delapan puluh tiga.
+
+Bimo S: Apa sih?
+
+Bimo S: Saya Rasio
+
+Bimo S: nggak normal sih. Cuma sudah rawat juga nggak normal. Itu bisa empat Ratus enam puluh dua. Itu juga nggak tahu. Saya cuma pakai data ini
+
+Bimo S: ini Kalau mau lihat nilai distribusinya. Kalau mau lihat korelasinya, tinggal pakai pemainnya. Core
+
+Bimo S: berasi. Tapi dipastikan bahwa antar variabel
+
+Bimo S: independent itu tidak ada namanya multi koyalitas jadi. Kalau di sini yang diberikan antara Roa sama Lockd A, S satu sama S dua.
+
+Bimo S: Jadi dulu harus di bawah. Idealnya, itu harus di bawah Nol koma enam gitu.
+
+Bimo S: Tapi masih ada garansi sampai nol. Koma, nol, koma, enam, lebih nggak apa apa? Sedikit sih, Tapi nggak batas maksimal Dan Nol koma tujuh. Ini kan nilai
+
+Bimo S: nilai korelasi antara sama Roa, kan? Cuma negatif. Lima, empat. Itu memenuhi Diambang. Batas gitu.
+
+Bimo S: Apalagi, bisa
+
+Bimo S: Tapi udah coba ini kompleks. Kita coba kalau ini pasukannya Sekalian lah.
+
+Bimo S: Ini tuh untuk menampilkan kabel salaman E sport,
+
+Bimo S: tapi pastikan jadi status Sp Okulir dulu.
+
+Bimo S: Kecepatan gini.
+
+Bimo S: Ukuran gitu langsung mempertabilnya seperti ini.
+
+Bimo S: Nah, ini kan kelihatan, ya. Ini kan? Bintang, Satu, kan? Signifikan sepuluh persen Ini milik konstan sih. Nelayan konstan tuh di Beta nol, ya
+
+Bimo S: Jadi kan, Ini beta nol Beta Satu Bth dua, kan?
+
+Bimo S: Nah, itu nah, Untuk mengekspor rangkumannya. Ini
+
+Bimo S: langsung Export, Mbak.
+
+Bimo S: Nah, aku punya.
+
+Bimo S: Jadi di board nya.
+
+Bimo S: Masa susah susah pakai pastel.
+
+Bimo S: Nah, seperti, ini Oke, lanjut
+
+Bimo S: Dracy Jm.
+
+Bimo S: Pakai banyak sih. Pakai ekstra phone ekstra phone.
+
+Bimo S: Sabun acek. Sabun dua yang paling umum keba paling banyak digunakan tuh dengan komanya, Tuh ekstra Bone Dua,
+
+Bimo S: kalau misalkan gua.
+
+Bimo S: Nah, ini kan sudah nantikan.
+
+Bimo S: M. T. L.
+
+Bimo S: Ga Tarung sih L Tiga saya memilihkan satu tahun dari Atm.
+
+Bimo S: Lalu ada X nya Roa Dua sama lock, ya?
+
+Bimo S: Nah, ini ada gym. Ada yang namanya juga Iq Style.
+
+Bimo S: Jadi Cnn itu Kalau singkatnya gimana ya?
+
+Bimo S: Istilahnya nih.
+
+Bimo S: Ini menggunakan instrumen.
+
+Bimo S: Mau kita gunakan apa saja yang di sini?
+
+Bimo S: Sebelumnya.
+
+Bimo S: Mungkin sekali pakai
+
+Bimo S: bentar lanjut,
+
+Bimo S: Oke, Iya, saya lihat dulu. Hasilnya jadi signifikan. Roa
+
+Bimo S: di sini, kan? Bintang tiga, Kak
+
+Bimo S: Lock Da juga signifikan. Bintang Dua
+
+Bimo S: Observasi pasti berkurang karena kan? Ini memunculkan satu tahun instrumennya. Instrument. Lalu
+
+Bimo S: nilai air itu nol. Koma nol, nol, dua. Nilai nilai R Duanya tuh Nol, koma satu, Dua, tujuh. Nah, artinya di sini. Itu Ar Satu Itu memenuhi ambang Batas Di mana kalau persyaratan Gmm, kan?
+
+Bimo S: Air syar itu harus signifikan Dan air dua itu tidak boleh signifikan. Atau insignifikan. Kriterianya. Lalu yang syarat dan zin atau file di tesnya, atau instrumen, yang kita gunakan Itu file atau enggaknya, Itu
+
+Bimo S: harus juga insignifikan. Lalu di atas nol, koma, nol lima, dan keduanya memenuhi syarat, yaitu nol koma enam, satu, Lima dan nol koma. Empat, sembilan, dua. Nah, meski begitu, memang karena sifatnya ekstra. Bond dua, ini kan? Dia difference,
+
+Bimo S: maka ada kelemahan dengan Kebanyakan instrumen yang digunakan
+
+Bimo S: kan? Tadi kalau utama ada sebanyak sembilan instrumen di mana kan? Sembilan belas Instrumen ini hampir menyamai jumlah
+
+Bimo S: individual banknya, Yaitu tiga puluh sembilan atau dikhawatirkan. Ada kelemahannya Di situ. Memang sifatnya,
+
+Bimo S: tapi ini, kan? Jadi, signifikan dia setelah melakukan pengisian Cm malah signifikan Gitu itu sih, apalagi ya.
+
+Bimo S: Oke, sambil sini Dulu ada pertanyaan.
+
+Bimo S: Sebenarnya, ini ilmu praktik sih. Learning by doing sih. Kalau kalian enggak praktekin Ini nggak bakal ketahuan. Nanti kalian
+
+Bimo S: apa namanya Kesulitanya di mana sih?
+
+Bimo S: Kalau belum, kita lihat dulu, mungkin. Oke, Oke, silakan, Mas.
+
+Firnas Shotta: Tadi tuh kan? Ini kan tiba tiba. Ada rumus dan lain lain, kan? Itu
+
+Firnas Shotta: kita. Itu nginput sendiri atau otomatis Dari startannya Tuh gimana, Mas?
+
+Bimo S: Jadi, ada dua Mas Sota. Jadi, pertama, itu memang bawaan
+
+Bimo S: terus. Yang Kedua, itu memang harus instal. Kalau kita menginstal namanya. Dan memang komen tuh. Asese instal gitu.
+
+Bimo S: Nah, kalau kalau yang aku tampil ini semua bawaan, berarti artinya kalian enggak usah menginstal tuh Udah, aduh, Aku udah ada di stata gitu,
+
+Bimo S: kan? Cukup menghafal kuman kemauannya. Ini sih ataupun bisa cek Di Charge juga ada sih sebenarnya yang ingin tak teka di sini, kan? Dimahamin aja sih penggunaannya gitu. Kalau comment mah cari banyak sih. Karena enggak terlalu susah sekarang mereka
+
+Bimo S: itu Mas Sota.
+
+Firnas Shotta: Oke, oke, terima kasih.
+
+Bimo S: Jadi, tak contohin. Tak contohin satu ini, Mas. Apa namanya komen yang harus diinstal kemarin? Tuh, aku misal. Ini
+
+Bimo S: Ini Tadi serial. Benar, benar, jadi sebenarnya gini. Nah, ini ada pengujian diagnostik lanjutan. Jadi yang tak sekarang tadi kan baru Lm sama
+
+Bimo S: Amousement, kan? Nah, ada juga namanya. Itu Robus Robust Cluster. Nah,
+
+Bimo S: Robes. Cluster itu digunakan untuk apa? Jadi gini pada dasarnya kan
+
+Bimo S: ada kekhawatiran bahwa individual Satu dengan lain atau bangsa Dengan lain. Itu ada namanya autokorelasi gitu ataupun heterosdaksitas gitu. Nah, itu apa lagi gitu? Nah, autokorelasi itu gini, Contohnya adalah kita misalkan mencontohkan Esg
+
+Bimo S: ketika ini ada bank Bca sama Bank Btn gitu. Nah, ketika Bank Bca Tuh
+
+Bimo S: mengimplementasikan Esg lebih bagus Atau lebih tinggi daripada Bank Btn. Maka
+
+Bimo S: di satu sisi, itu, Btn itu akan merasa dia itu perlu mengim, mengimplementasikan Sg juga setinggi Bca gitu. Jadi ada auto korelasi secara tidak langsung gitu. Nah, gunanya dalam statistik robus cluster itu. Apa itu adalah untuk
+
+Bimo S: istilahnya? Apa melakukan cluster Ataupun me mengkotak kotak antar individu itu. Biar tidak adanya autokrelasi gitu. Nah, sebenarnya kalau direkomendnya apa
+
+Bimo S: komen tuh gampang, Ya, komennya itu tinggal Menambahkan R Sih di di belakang
+
+Bimo S: es Direct tadi. Misalkan ini, ya.
+
+Bimo S: Nah, asalkan. Tapi kan yang semi hitam, kan? Rt ini, Ya, saya takut. Tambah yang ini. Ya
+
+Bimo S: udah, Mbak. Aku tambah baik, tapi kan ini kan signifikan yang sepuluh persen. Nah, aku tambah r
+
+Bimo S: pasti jadi Nggak signifikan, ya? Karena apa qur Al Al Quran Gitu
+
+Bimo S: Masih Signifikan okelah biasanya. Karena, kita akan mempengaruhi standar nya
+
+Bimo S: jadi robes Taster Itu Dia Itu lebih ketat. Penggunaan standar erornya atau toleransi Kesalahan itu lebih lebih. Apa lebih record? Nya itu? Lebih ketat lah gitu.
+
+Bimo S: Bisa pakai
+
+Bimo S: Ataupun vce robust. Itu juga bisa sih macam macam sih itu. Tapi pada dasarnya sama aja gitu. Nah, uji diagnostik yang dilakukan itu dengan Apa Itu dengan menambahkan
+
+Bimo S: yang namanya itu? World Rich Test sih.
+
+Bimo S: Tes salah satunya.
+
+Bimo S: Nah, kulit tes itu, itu kan Dia itu nggak ada Bawaannya atau obsesarian Ini nggak nggak bawaan dari Sata
+
+Bimo S: Maka perlu melakukan esensi esenc instal. Ini sditas tiga. Ini empat, delapan puluh Express
+
+Bimo S: karena kan? Pesan delapan Ini tak klik seasing. Stall Six.
+
+Bimo S: Itu baru menginstal proses Meng Install.
+
+Bimo S: Oke, contohnya seperti itu sih. Jadi kalau memang belum Ada klik aja sesi instal. Terus Dokumen apa yang mau di Install itu? Tapi kalau dasarnya tadi aku presentasikan, sebenarnya itu
+
+Bimo S: udah ada bakwan Di status itu
+
+Bimo S: ada pertanyaan lagi. Kalau nggak ada, kita bisa break sepuluh menit dulu sih?
+
+Bimo S: Nanti Ini tak share kok Yang buffel yang ini. Ya,
+
+Bimo S: yang tadi bukan yang banyak kulit yang aku jalankan tadi,
+
+Bimo S: Tapi tetap penggunaan buffel ini kita. Katanya harus me Apa istilahnya meng Adjust dengan konteks sekalian kayak kayak lokasi. Di mana nama nama variabelnya? Apa karena start besar? Kecil Huruf itu juga mempengaruhi gitu, kadang kalau
+
+Bimo S: kita. Tapi kan aku klik Roa Roa Dua itu aja udah beda, kan? Nah, itu kayak gitu. Nyampe dilihat lebih hati hati. Nanti aku Share ini. Oke, kalau belum ada. Kita lihat sepuluh menit habis itu. Mungkin kita lanjut ke dua Sl aja lah, Ya,
+
+Bimo S: biar cepat. Kelar sih. Oke, oke,
+
+Bimo S: jadi kita balik ya. Tadi kan aku udah ngasih komen Jmm, tapi aku mau ngerangin.
+
+Bimo S: Sebenarnya fungsi kirim itu apa? Nah, Ini aku
+
+Bimo S: presentasikan dulu, jadi biar ada sedikit teori. Ada juga prakteknya sih.
+
+Bimo S: Berarti kenapa kita gunakan Cm pertama? Kayaknya
+
+Bimo S: di By Seikle
+
+Bimo S: gitu.
+
+Bimo S: Sorry, sorry, kepental. Ya,
+
+Bimo S: aku contohkan dari beberapa artikelku, tapi sebentar, aku habis ngambil chancer dulu.
+
+Bimo S: Oke, kita lanjut.
+
+Bimo S: Saya Screening
+
+Bimo S: pembelikan dari artikel bank ini. Coba dia pakai Usls Dan Cnn
+
+Bimo S: dipakai ketika untuk mengatasi apa yang namanya indokrinitas gitu Nah, endogritas itu. Apa ada beberapa masalah yang dutinitas
+
+Bimo S: yang paling banyak? Device itu? Pertama adalah Refresh Klausalitas atau
+
+Bimo S: kaos kausalitas serta dimana X itu akan mempengaruhi Y.
+
+Bimo S: Tapi di samping itu, dia itu juga akan mempengaruhi X gitu.
+
+Bimo S: Nah, misalnya, apa? Asalkan di konteks paper ku, ini yang terkait
+
+Bimo S: gender Diversity dan Esg Nah, asumsi Inovitas yang aku pakai di sini gitu, ya?
+
+Bimo S: Nah, ini Smit Ormas.
+
+Bimo S: Nah, dari First Fasilitas, kan?
+
+Bimo S: Di mana Gender diversi dua gender Diversitas. Itu akan mendorong Esg, tetapi di satu sisi, Sg itu sendiri, juga akan mendorong partisipasi final Direktur di perusahaan gitu. Nah, itu adalah fasilitas terbalik. Yang kedua itu ada namanya Unlimited Bias. Variabel gitu
+
+Bimo S: ini, kan?
+
+Bimo S: Nah, atau Varia atau bias variabel yang ditiadakan karena tidak termasuk dalam model ginian kita.
+
+Bimo S: Contohnya, apa contohnya? Misalkan di sini kan ada namanya Family Ownership dari segi kontroversis maupun Director tenor gitu. Nah, ini yang nggak ada di model
+
+Bimo S: tapi yang paling umum itu device sama
+
+Bimo S: variabel. Nah, itu ditanggung dengan namanya
+
+Bimo S: Gm sama sama Dua sales. Jadi
+
+Bimo S: Cm dan dua Salas itu ibarat dua metode yang berbeda.
+
+Bimo S: Namun, dia itu memiliki tujuan yang sama gitu, yaitu mengatasi Indukrenitas tadi gitu,
+
+Bimo S: lalu Apa kan hasilnya? Sudah, ini hasilnya.
+
+Bimo S: Nah, ini hasil tuah Sls sama Cmm.
+
+Bimo S: Nah, bedanya di sini. Itu Gmm ku Yang aku pakai di sini itu hanya first Step, kan? Jm, itu ada Boostep dan First Step. Tapi hafal itu. First Step tapi dengan Dua sales. Nah, kalau tadi sudah pas dua sales nya nanti. Nah, Jm di sini, itu hasilnya. Ini tadi.
+
+Bimo S: Nah, ini harganya harus memilih memenuhi kriteria di atas nomor nol lima. Dia terpenuhi ya?
+
+Bimo S: Nah, terus kalau dua sales dua sales itu jadi gini atau sales bedanya gini
+
+Bimo S: Kalau Gmmm itu, itu instrumen yang kita gunakan Itu menggunakan
+
+Bimo S: Leg variabel dari X kita gitu.
+
+Bimo S: Nah, kalau untuk Sls instrumen yang kita gunakan, itu. Kita harus mencari literatur yang mendukungnya gitu.
+
+Bimo S: Jadi, sebenarnya dua Sl tuh itu lebih sulit sih. Ataupun
+
+Bimo S: ibaratnya itu bukan kelas sekalian sebagai
+
+Bimo S: Mahasiswa Satu gitu. Karena kalian harus mencari instrumen apa yang valid dan akurat gitu yang bisa kalian Gunakan Nah,
+
+Bimo S: di sini itu dalam konteks Esg dan menggunakan instrumennya itu. Ada dua.
+
+Bimo S: Itu leg Variabel gender diversity dan rata industri minta terangkan di segala Nah, ini Wimple To instrument
+
+Bimo S: Nah, ini dan industri lever Average itu.
+
+Bimo S: Argumentasinya ada di sini. Di mana adopsi Direktur di tahun sebelumnya akan mempengaruhi
+
+Bimo S: perusahaan untuk mengadopsi jumlah yang hampir serupa dengan tahun sekarang gitu.
+
+Bimo S: Nah, begitu pula dengan rata industri. Ibu di mana? Misalkan kalau Pam,
+
+Bimo S: kalau bank itu kan kita Mau melihat rata rata Direktur itu. Ada berapa orang sih di dewan? Dewannya Bank itu? Nah, itu akan menjadi apa? Ibarat tadi menjadi patokan Buat
+
+Bimo S: bank lain. Itu mengadopsi jumlah yang serupa di rata Industrinya. Gitu. Jadi, dua instrumen itu
+
+Bimo S: aku gunakan Dis Aku gunakan di sini sebagai Justifikasi gitu.
+
+Bimo S: Nah, nanti ada. Nah, Ketua Sls itu lebih rumit. Ada banyak sekali istilahnya. Itu? Apa Ya,
+
+Bimo S: Setelahnya itu diagnostiknya ada di Samping Itu dia, itu harus
+
+Bimo S: First Sls nya signifikan dulu. Jadi gini Fresh Sl itu. Kita akan melakukan progresi
+
+Bimo S: dengan X nya ini, jadi Y
+
+Bimo S: Dan pilihan variabel instrumennya jadi x gitu untuk menandakan apakah memang
+
+Bimo S: instrumen yang kita gunakan itu akan mempengaruhi eks utama kita gitu, prakteknya tak jelasnya.
+
+Bimo S: Nah, setelah itu, signifikan berarti, kan? Instrumennya memang bisa digunakan.
+
+Bimo S: Setelah digunakan, instrumen itu akan dilempar atau jadi two Sls Di berikutnya gitu
+
+Bimo S: Nah, baru itu di regresikan. Oke, langsung kita praktekkan juga.
+
+Bimo S: Aku stop, saudara.
+
+Bimo S: Oke, tunggu, untuk menyiapkan.
+
+Bimo S: Nah, kita ini baju bajet, Ya,
+
+Bimo S: Rasio Limitasi
+
+Bimo S: lumayan di sini.
+
+Bimo S: Kita yang kosong gitu. Ya,
+
+Bimo S: kita masuk online
+
+Bimo S: setiap perangkat. Apakah tadi itu kami Saat menggantikan
+
+Bimo S: dan toa
+
+Bimo S: saya pengatas Terima kasih, bawanya ini. Ya, ini pas Pas Masalah sih.
+
+Bimo S: Sudah sepuluh juta, Ya,
+
+Bimo S: transfer. Ya, Instrumennya enggak valid menjadi pengganti Dari Roa, tapi Enggak apa? Apa kita Next orang?
+
+Bimo S: Nah, setelah kita kembalikan tadi, buka sales Ya, Biaya semula, kan?
+
+Bimo S: Pokoknya, ini Xxty Aq Kayaknya ini harus Saya instal sebagai instal gitu Kalau nggak salah, oke? Nah, ini
+
+Bimo S: minimal dua sih makanan sampai
+
+Bimo S: kalau tua saya sendiri dan M terus
+
+Bimo S: Mbak,
+
+Bimo S: Oke, sekitar langsung
+
+Bimo S: sama Mbak, ya?
+
+Bimo S: Nah, hasilnya. Ini
+
+Bimo S: Lm statistiknya. Itu kita cek Lm statistiknya. Itu.
+
+Bimo S: Dia nggak signifikan. Ini biayanya kan di atas Nol koma, nol lima. Artinya itu juga secara pengujian. Diagnosisnya nggak lolos.
+
+Bimo S: Cruk donat atau statistiknya juga. Dia nggak signifikan. Dia juga nggak Memenuhi syarat menjadi instrumen yang valid. Stok gitu juga sama.
+
+Bimo S: Sarkan dia signifikan. Yang di mana Sargan itu? Harusnya itu dia insignifikan
+
+Bimo S: kalau enggak punya pikir Ya, Intinya, itu sih yang saya ingin lihat.
+
+Bimo S: Sederhana gitu Cuma memang paling sulit adalah menentukan instrumen yang perlu kita pakai untuk diterapkan dalam two sls Itu. Cuma contoh jadi. Pakai apa seperti itu kita memilih instrumen
+
+Bimo S: lalu? Instrumen tadi diterapkan jadi fast Sls Apakah. Instrumen tadi bisa menggantikan X Utama kita. Kalau signifikan memang bisa menggantikan X Utama sudah sudah bisa menggantikan kita. Masukkan ke dua Sl dan komen Xta Furette tadi
+
+Bimo S: dengan persyaratan yang agak stick tadi. Oke sih, itu saja sih. Itu secara sederhana seperti itu untuk mencari instrumen yang susah Sih.
+
+Bimo S: Terus apa lagi ya?
+
+Bimo S: Ada pertanyaan sebenarnya Sederhana sih. Malah gata. Cuma gitu gitu.
+
+Bimo S: Tapi ada banyak sih
+
+Bimo S: nih, ini yang aku pakai Ini dari kelompoknya. Berapa? Ya, penasaran. Ini cek. Ini
+
+Bimo S: data bank.
+
+Bimo S: Data.
+
+Bimo S: Itu kelompok Grup Lima Lima. Itu ada Dion. Kevin, Arina, orangnya. Mana? Ini.
+
+Kevin Alifiano: Mas.
+
+Bimo S: Oke, daftar dari mana? Ke tamu.
+
+Kevin Alifiano: Dari Laporan keuangan perusahaannya. Itu Mas dari website sama dari Itex nya.
+
+Bimo S: Dirimu. Enggak pakai ini, Kak. Refinitif.
+
+Dhion: Mbak, Evi, Mbak.
+
+Kevin Alifiano: Negatif apa itu, Mas?
+
+Bimo S: Belum tahu, ya? Oke, oke, sebentar.
+
+Bimo S: Soalnya kalau dari laporan keuangan bisa sih, Tapi kan itu effort banget. Ya, dan Aku lihat tadi sekilas yang anugerah. Aku lah tadi juga
+
+Bimo S: banyak Data. Itu yang nilainya itu nggak normal. Ya? Atau Non, Apa istilahnya, Ya, Ekstrim itu loh kayak tadi, kan? Roa berapa
+
+Bimo S: Terus tadi ada yang berapa Ratus? Berapa ratus persen, Mbak? Empat puluh lima persen. Nah, refinitif Gimana ya?
+
+Bimo S: Refinitif tuh Kalian langganan sih. Tapi harus ke Fintech gitu. Jadi Levin refinitif sebuah database
+
+Bimo S: yang menyediakan laporan keuangan maupun laporan kelanjutan Apapun data itu banyak banget sih. Di definitif. Dan di situ kita nggak usah pusing. Pusing, narik. Sudah ada semuanya,
+
+Bimo S: dan itu biasanya sudah Valid dan Sudah bagus.
+
+Bimo S: Apa tak contin sekalian? Tak contin sekalian aja.
+
+Bimo S: Yang empat puluh. Ini
+
+Bimo S: katering, kan? Ini, ini punyanya Ugm. Soalnya yang aku contohkan nanti.
+
+Kevin Alifiano: Oh, mas.
+
+Bimo S: Kalau yang Uns itu harus pakai, harus pakai di
+
+Bimo S: Fintech. Nggak bisa pakai terminal online.
+
+Bimo S: Kita contohkan Tak contohkan sekalian nariknya.
+
+Bimo S: Nah, ini kita buka definitif
+
+Bimo S: login dulu selain.
+
+Bimo S: Oke, aku pakai. Jadi nggak bisa, Ya, Ada yang makin rendang saja sudah masuk.
+
+Bimo S: Nah, Ini semua data listek data yang dia itu tercatat dalam setiap bursa dan seludinya. Itu ada
+
+Bimo S: tentang Netflix Screener
+
+Bimo S: masak banget Halo, hampir satu dari laporan keuangan.
+
+Bimo S: Nah, ini screener.
+
+Bimo S: Mungkin kalian. Kita akan gunakan besok sih. Pas skripsi begitu.
+
+Bimo S: Nah, ini finansial. Aku klik. Ini kan berarti Sekitar keuangan gantinya aku. Bersempit aja di indonesia Saja ya, Baca, semua
+
+Bimo S: nah. Katanya, disifatkan taktik
+
+Bimo S: netflix Sekeluarga Aja
+
+Bimo S: series Nah. Ini, financial gitu Kita fix bahkan ke belakang, ya?
+
+Bimo S: Baik, Kak Rini.
+
+Bimo S: Kita masukkan Ad, kan? Ada total aset.
+
+Bimo S: Tidak sama tadi.
+
+Bimo S: Sepuluh tahun juga
+
+Bimo S: lagi Total Equity itu. Ya,
+
+Bimo S: sama juga sepuluh tahun.
+
+Bimo S: Nah, udah, ini.
+
+Bimo S: Oke,
+
+Bimo S: kita tunggu dulu. Naik dada, Small danamon maid meeting dan sebagainya, kalau udah Kita export Exelnya
+
+Bimo S: nggak perlu input manual satu per satu, kan? Bisa kenakannya di Fintech.
+
+Bimo S: Tutup royal sih. Intinya, menggunakan rekening itu,
+
+Bimo S: tapi ini datanya. Ya, Dia perlu dibuat panel ini, kan? Dia menjerat ke tanam, kan?
+
+Bimo S: Ini kan melakukan riset. Namanya Biar kayak tadi, kan? Tahun ke bawah gitu gitu.
+
+Bimo S: Ini variabel Sg nya.
+
+Bimo S: Dua, lima, Dia mundur dua, lima, dua, empat, dan seterusnya. Total Asep sama.
+
+Bimo S: Halo, Kak, Sama ada Semua dalam keluar. Kayaknya totalnya kita ada
+
+Bimo S: terusnya udah lengkap sih sampai sana seperti itu sekalian input manual. Kak
+
+Bimo S: Bank, fokus Bank fokus kita Nggak langganan sih. Uns memang mengambil dari Anu dari B
+
+Bimo S: dari Bi. Kalau di solo itu Yang Bi dekat benteng itu bisa sih Ada Satu satu komputer di sana yang database nya. Dia langganan khusus bank, sih. Kalau yang definitif, dia nggak cuma bank yang penting, semua perusahaan Yang tercatat atau listrik aja di semua perusahaan
+
+Bimo S: itu. Oke, ada pertanyaan lagi?
+
+Bimo S: Soalnya tadi data yang sering aku cek tadi. Kalau ini ya, Itu nggak mana, ya?
+
+Bimo S: Baik, ekstrim ekstrim. Yang lainnya enggak enggak normal lah. Jadi jadi agak aneh gitu, tapi karena surat latihan, okelah
+
+Bimo S: sih, Ya,
+
+Bimo S: jadi meeting. Ya, lupa silakan lah, sebentar.
+
+Bimo S: Bagus, ini penting juga adalah membaca koefisien dan.
+
+Bimo S: Jadi ini adalah tabel umum di ruangan sikapnya Ada banyak. Itu pasti ada temuan utama. Ada kompasnas. Ada
+
+Bimo S: Endocinity Trackling. Segala macam lah.
+
+Bimo S: Maunya gini, Kak,
+
+Bimo S: kita baca tabel. Nah, teman, teman, Aku kan di sini, ya. Nah, main television. Nah, tas ini adalah koefisien
+
+Bimo S: atau nilai arah atau nilai kekuatan Magnitude itu mempengaruh, yaitu berapa
+
+Bimo S: Nilainya gitu. Nah, bawahnya adalah nilai T atau signifikan, Atau enggaknya yang aku terangkan tadi
+
+Bimo S: Di mana kalau dia itu signifikan Sepuluh persen, kan Satu Koma, enam, lima. Terus signifikan. Lima persen. Itu satu koma sembilan. Dua. Ya, signifikan. Satu, tiga, signifikan. Bintang tiga atau satu persen, itu Dua koma, empat, lima atau lima puluhan sekitaran untuk.
+
+Bimo S: Nah, kalau ini kan latinnya, kan? Tujuh, ya ataupun bintang tiga yang dan positif, ataupun Artinya dia itu
+
+Bimo S: gender Diversity Itu akan mempengaruhi Usg secara linear.
+
+Bimo S: Nah, beda kalau negatif seperti yang Board Size ini Bs Ini Board, Size, Dimana dia tuh negatif signifikan. Artinya bahwa semakin besar ukuran dewan, perusahaan justru akan menurunkan performa Asb mereka gitu,
+
+Bimo S: kan? Negatif Signifikan di sini.
+
+Bimo S: Ini signifikan semua. Nah, ini nggak signifikan, ya. Contohnya nggak signifikan karena kan Dia kan di bawah batas ambang minimum tadi yang satu koma Enam, lima tadi. Ini kan dua koma. Enam
+
+Bimo S: lagi nggak. Campak yang asing gitu, kan? Yang paper goreng ini
+
+Bimo S: dan pembacanya seperti itu, Singkatnya seperti itu.
+
+Bimo S: Itu nilai An. Nilai nilai Wi Fi saya sama. Nilai T itu sih Ada chat.
+
+Bimo S: Wah, itu udah dikasih influen sama Mbak Teusa. Thank you, Mbak.
+
+Bimo S: Ini contoh layanan pembaca. Baca.
+
+Bimo S: Nah, ini sama dia ngasih ini juga karena kan Nol Koma Sembilan, delapan, cuma satu Koma Dua ratus satu Koma enam, lima.
+
+Bimo S: Ada yang tipis, nggak ya? Nah, ini kan tipis, Ma, Satu koma. Sembilan puluh. Oke, lah, satu Koma delapan, tujuh. Ini kan sini, kan? Cuma
+
+Bimo S: sepuluh persen, kan? Dia itu di atas. Satu koma, enam, lima. Tapi Sudah, di bawah satu Koma sembilan, dua, ya? Makanya kan di sini, kan? Satu bintang satu atau sepuluh persen,
+
+Bimo S: kan? Signifikannya Artinya apa? Ini adalah toleransi ke saham gitu.
+
+Bimo S: Kalau dia signifikan sepuluh persen, maka artinya ada hasil keadilan itu. Ada kemungkinan sepuluh persen itu salah gitu.
+
+Bimo S: Kalau signifikan lima persen, berarti Ada kemungkinan lima persen itu salah gitu. Jadi, kalau di penelitian sosial kita, itu masih ada toleransi sampai sepuluh persen gitu,
+
+Bimo S: tapi beda kalau Kalian tanya di teman teman, Misalkan di kedokteran ataupun. Apa dia itu signifikan di bintang tiga atau toleransi? Soalnya hanya satu, hanya satu persen gitu karena kan mereka berhubungan dengan nyawa. Ya, beda dengan kita. Yang hanya sosial. Sepuluh persen masih bisa lah Gitu
+
+Bimo S: gitu sih. Ya, tinggal Square. Ini artinya begini
+
+Bimo S: Seberapa bagus atau basic model kalian? Ini menjelaskan Y Gitu
+
+Bimo S: di sini, kan? Air swab nya, kan? Nol koma, satu, Satu, enam. Di mana artinya sebelas koma enam persen
+
+Bimo S: Gs itu dapat diterangkan dengan modalku atau dengan model
+
+Bimo S: aggres Itu yang lap T A Sampai dapat track quality itu.
+
+Bimo S: Dan sisanya
+
+Bimo S: empat persen. Itu dijelaskan oleh model yang lain di luar modelitian Go. Itu namanya Square atau kekuatan
+
+Bimo S: Seberapa bagus model kalian menjelaskan? Yey gitu
+
+Bimo S: Itu sih Implementasinya juga ada sih di penelitian. Keperilakuan ini sama saja sih pengertiannya.
+
+Bimo S: Oke, oke, apalagi Itu Itu doang sih.
+
+Bimo S: Ada pertanyaan sebelum tak tutup.
+
+Bimo S: Ini Sub sample Gitu aja sih. Keuangan. Ada juga sebenarnya kayak Bsm itu, Itu kayak mengatasi
+
+Bimo S: namanya bias, sampling, atau kemungkinan ada
+
+Bimo S: pemilihan sampel yang diabaikan lah. Intinya, seperti itu ada juga modernisingline.
+
+Bimo S: Banyak banget soal yang harus diperangkat, Tapi yang intinya cuma tadi sih. Intinya, cuma pakai Fa atau Led utama. Lalu Jnm untuk mengatasi itu paling paling awal sih, nanti kalau banyakan lagi. Itu bisa dipelajari di tingkat lanjut. Itu aja sih. Ada pertanyaan, teman, teman. Kalau enggak ada, kita cukupkan udah hampir jam lima Juga,
+
+Bimo S: kalau boleh tahu luaran mata kuliah ini nanti, Apa Mas?
+
+Bimo S: Pro Proposal sampai hasil atau gimana, Mas?
+
+Bimo S: Aku Search enggak kelupaan.
+
+Bimo S: Terus ada Selama
+
+Bimo S: kalau yang dekat juga
+
+Bimo S: Jnt Mada.
+
+Bimo S: Kalau nggak salah Sa.
+
+Bimo S: Oke, itu saja. Sudah. Itu
+
+Bimo S: Sebentar, tutup. Ini ada permintaan dari Pak Ari, Bisa on cam sebentar?
+
+Bimo S: Whatsapp Stand Tak screenshot, bisa kan?
+
+Bimo S: Apa formula itu?
+
+Bimo S: Tak, tunggu, ya, ini takdir.
+
+Bimo S: Kirim Pak Andi nanti, jadi biar Beliau yang absen, ya? Apa nggak wewenang nanti?
+
+Bimo S: Ini ada tiga slide siap siap. Aku nggak tau sekalian di slide mana Mohon tak screenshot
+
+Bimo S: Hasilnya seperti itu tadi.
+
+Bimo S: Tapi sarankan supaya teman teman.
+
+Bimo S: Oke, siap. Pertama, siap aku. Aku screenshot.
+
+Bimo S: Satu, dua.
+
+Bimo S: Oke, ya, terus yang kedua,
+
+Bimo S: satu,
+
+Bimo S: Satu, dua, tiga, Terus Screenshot Yang kedua.
+
+Bimo S: Itu yang ketiga.
+
+Bimo S: Yang ketiga. Ini terakhir satu.
+
+Bimo S: Sip, Thank, you, teman. Teman. Semuanya, aku tutup. Ya Makasih atas partisipasinya. Empat belas hari ini.
+
+Bimo S: Aku mohon maaf. Besok ada kelas lagi nanti. Tapi bukan aku yang ngasih presentasi itu ada. Mas Web
+
+Bimo S: memang lebih fokus ke Pfvr. Kalau
+
+Bimo S: nanti akan lebih lengkapnya besok. Pas pertemuan berikutnya. Oke? Maaf, mohon maaf dan aku tutup wassalamualaikum warahmatullahi Wabarakatuh.
+
+Kemal Adhitamaa: Waalaikum. Salam.
+
+Kevin Alifiano: Terima kasih, Mas.
+
+Kemal Adhitamaa: Terima kasih, Mas.
